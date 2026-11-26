@@ -52,7 +52,7 @@ py -m pytest test_ai_B.py --cov=load_scores --cov-report=term-missing
 | 통과 | 16 | 17 |
 | 실패 | 0 | 4 |
 | 통과율 | 100% | 80.95% |
-| 커버리지 | 측정 후 기입 | 78% |
+| 커버리지 | 80% | 78% |
 
 ## 5. 실패 원인
 
